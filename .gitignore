@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+.DS_Store
+chroma_store/
+data/images/
+data/manifest.csv
+*.egg-info/
+venv/
+.venv/
+WRITEUP.md
+WRITEUP.pdf
+docs/
+SUBMISSION.md
+SUBMISSION.pdf
+.claude

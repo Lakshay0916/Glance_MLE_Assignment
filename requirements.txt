@@ -1,0 +1,17 @@
+torch==2.13.0
+torchvision==0.28.0
+transformers==5.13.1
+spacy==3.8.14
+chromadb==1.5.9
+datasets==5.0.0
+huggingface_hub==1.23.0
+scikit-image==0.26.0
+numpy==2.5.1
+pillow==12.3.0
+python-dotenv==1.2.2
+requests==2.34.2
+tqdm==4.68.4
+streamlit==1.59.2
+
+# After installing requirements, also run:
+#   python -m spacy download en_core_web_sm
