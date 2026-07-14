@@ -8,7 +8,7 @@ regardless of how the sentence is worded.
 
 Environment/formality keywords are extracted separately via plain substring
 match against ENVIRONMENTS/FORMALITY -- they're single standalone words in
-the eval queries, with no binding ambiguity to resolve.
+the eval queries, with no binding ambiguity to resolve..
 """
 
 import spacy
